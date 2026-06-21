@@ -4,7 +4,7 @@
 <!--                      ANIMATED HEADER                          -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,20,24&height=200&section=header&text=DHANUSHKUMAR%20T&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Engineer%20%7C%20Developer%20%7C%20Innovator&descSize=18&descAlignY=58&animation=twinkling" width="100%" />
+![](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,19,20,24&height=200&section=header&text=DHANUSHKUMAR%20T&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Engineer%20%7C%20Developer%20%7C%20Innovator&descSize=18&descAlignY=58&animation=twinkling)
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--                      TYPING ANIMATION                         -->
